@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CourseManager.API/CourseManager.API.csproj" />
+  <Project Path="CourseManager.Communication/CourseManager.Communication.csproj" />
+  <Project Path="CouseManager.Application/CouseManager.Application.csproj" />
+</Solution>
